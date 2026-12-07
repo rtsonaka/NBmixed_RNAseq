@@ -10,6 +10,6 @@ Modelling longitudinal RNAseq data using Negative Binomial mixed models.
 This code has been used to run the simulation study descibed in Tsonaka 
 & Spitali (2020). 
 
-Reference: Tsonaka, R. and Spitali, P. (2020). Negative Binomial mixed models under the maximum likelihood method can be used for longitudinal RNAseq data. Under review.
+Reference: Tsonaka, R. and Spitali, P. (2021). Negative Binomial mixed models under the maximum likelihood method can be used for longitudinal RNAseq data. Briefings in Bioinformatics. doi: 10.1093/bib/bbaa264. PMID: 33152752; PMCID: PMC8293834.
 
 ###
