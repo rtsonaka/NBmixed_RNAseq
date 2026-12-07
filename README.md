@@ -8,7 +8,7 @@ Modelling longitudinal RNAseq data using Negative Binomial mixed models.
 * Dataset.txt: Contains a toy dataset with longitudinal RNAseq collected on 10 subjects at 5 occasions: baseline and at 0.5, 1.0, 1.5, 2.0 weeks, afterwards. Subjects are assumed to be assigned to 2 treatments groups A and B and our interest is to test group differences over time. The data have been simulated from a Negative Binomial mixed effects model and the first half of the genes are assumed to be differentially expressed between the 2 groups at baseline and over time.
 
 This code has been used to run the simulation study descibed in Tsonaka 
-& Spitali (2020). 
+& Spitali (2021). 
 
 Reference: Tsonaka, R. and Spitali, P. (2021). Negative Binomial mixed models under the maximum likelihood method can be used for longitudinal RNAseq data. Briefings in Bioinformatics. doi: 10.1093/bib/bbaa264. PMID: 33152752; PMCID: PMC8293834.
 
